@@ -32,3 +32,6 @@ rustc-ice-*.txt
 
 # Environment / secrets
 .env
+
+# To-do app data
+todos.txt
